@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --white-text: #FFFFFF;
+    --light-text: #F0ECFA;
+    --medium-text: #d0c8e2;
+    --accent-light: #e0d9ed;
+
+    --pastel-lilac: #b397d6;
+    --deep-purple: #9a7dde;
+    --dark-purple: #2c2a4a;
+    --darker-purple: #1a192a;
+
+    --bs-primary: var(--deep-purple);
+    --bs-primary-rgb: 154, 125, 222;
+
+    --bs-body-bg: var(--darker-purple);
+    --bs-body-color: var(--light-text);
+    --bs-tertiary-bg: var(--dark-purple);
+
+    --bs-secondary-color: var(--medium-text);
+
+    --bs-body-emphasis-color: var(--white-text);
+    --bs-heading-color: var(--white-text);
+
+
+    --bs-border-color: rgba(255, 255, 255, 0.15);
+
+    --bs-accordion-btn-color: var(--white-text);
+    --bs-accordion-btn-bg: var(--dark-purple);
+    --bs-accordion-active-bg: var(--deep-purple);
+    --bs-accordion-active-color: var(--white-text);
+    --bs-accordion-icon-color: var(--white-text);
+    --bs-accordion-btn-focus-border-color: var(--deep-purple);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+
+
+    --bs-tooltip-bg: var(--deep-purple);
+    --bs-tooltip-color: var(--white-text);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease;
+    color: var(--light-text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--white-text) !important;
+}
+
+
+.text-body-secondary {
+    color: var(--medium-text) !important;
+}
+
+.card {
+    background-color: var(--dark-purple);
+    border: 1px solid var(--bs-border-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(154, 125, 222, 0.3);
+}
+
+.card-highlight {
+    border: 2px solid transparent;
+    background-image: linear-gradient(var(--dark-purple), var(--dark-purple)),
+        linear-gradient(to right, var(--deep-purple), var(--pastel-lilac));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+body {
+    padding-top: 70px;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    background-color: var(--dark-purple) !important;
+}
+
+.navbar-brand,
+.nav-link {
+    color: var(--white-text) !important;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: var(--pastel-lilac) !important;
+}
+
+.dropdown-menu {
+    background-color: var(--dark-purple);
+    border-color: var(--bs-border-color);
+}
+
+.dropdown-item {
+    color: var(--light-text);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--deep-purple);
+    color: var(--white-text);
+}
+
+.navbar .form-control {
+    background-color: var(--darker-purple);
+    border-color: var(--bs-border-color);
+    color: var(--light-text);
+}
+
+.navbar .form-control::placeholder {
+    color: var(--medium-text);
+}
+
+.navbar .btn-outline-primary {
+    color: var(--deep-purple);
+    border-color: var(--deep-purple);
+}
+
+.navbar .btn-outline-primary:hover {
+    background-color: var(--deep-purple);
+    color: var(--white-text);
+}
+
+
+.accordion-item {
+    background-color: var(--dark-purple);
+    border-color: var(--bs-border-color);
+}
+
+.accordion-button {
+    background-color: var(--dark-purple);
+    color: var(--white-text);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--deep-purple);
+    color: var(--white-text);
+}
+
+.accordion-button:focus {
+    border-color: var(--deep-purple);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+.accordion-body {
+    color: var(--medium-text);
+    background-color: var(--dark-purple);
+}
+
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--white-text);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23FFFFFF'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23FFFFFF'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.carousel-caption {
+    background-color: rgba(var(--bs-primary-rgb), 0.3) !important;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: var(--white-text) !important;
+}
+
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.footer {
+    background-color: var(--dark-purple);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    color: var(--medium-text);
+    border-top: 1px solid var(--bs-border-color);
+}
+
+.footer .text-body-secondary {
+    color: var(--medium-text) !important;
+}
+
+.footer .bi {
+    color: var(--medium-text) !important;
+}
+
+.footer .bi:hover {
+    color: var(--white-text) !important;
+}
+
+.modal-content {
+    background-color: var(--dark-purple);
+    border-color: var(--bs-border-color);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--bs-border-color);
+}
+
+.modal-title {
+    color: var(--white-text);
+}
+
+.modal-body p,
+.modal-body label {
+    color: var(--light-text);
+}
+
+.modal .form-control {
+    background-color: var(--darker-purple);
+    border-color: var(--bs-border-color);
+    color: var(--light-text);
+}
+
+.modal .form-control::placeholder {
+    color: var(--medium-text);
+}
+
+.alert-success {
+    background-color: rgba(var(--bs-success-rgb), 0.2);
+    color: var(--white-text);
+    border-color: rgba(var(--bs-success-rgb), 0.4);
+}
+
+.alert-success .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}

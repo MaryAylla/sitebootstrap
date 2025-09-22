@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ProdutoX | Landing Page Moderna</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav">
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#hero">ProdutoX</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#hero">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#features">Funcionalidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#showcase">Demonstração</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Planos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#pricing">Visão Geral</a></li>
+                            <li><a class="dropdown-item" href="#pricing">Plano Básico</a></li>
+                            <li><a class="dropdown-item" href="#pricing">Plano Pro</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#pricing">Plano Enterprise</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#faq">FAQ</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+                    <button class="btn btn-outline-primary" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-3 fade-in">
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <strong>Ótima notícia!</strong> Estamos com 20% de desconto em todos os planos Pro. Aproveite!
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <header class="masthead" id="hero" style="padding-top: 5rem; padding-bottom: 5rem;">
+        <div class="container col-xxl-8 px-4">
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+                <div class="col-10 col-sm-8 col-lg-6 fade-in">
+                    <img src="https://getbootstrap.com/docs/5.3/examples/heroes/bootstrap-themes.png"
+                        class="d-block mx-lg-auto img-fluid rounded-3 shadow-lg" alt="Imagem de Destaque ProdutoX"
+                        width="700" height="500" loading="lazy">
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Otimize seu fluxo de trabalho com o
+                        ProdutoX</h1>
+                    <p class="lead text-body-secondary">Nossa plataforma inovadora foi desenhada para aumentar sua
+                        produtividade e organizar suas tarefas de forma inteligente. Menos tempo gerenciando, mais tempo
+                        produzindo.</p>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                        <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Comece Agora</button>
+                        <button type="button" class="btn btn-outline-secondary btn-lg px-4">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-section py-5" id="features">
+        <div class="container px-4">
+            <h2 class="pb-2 border-bottom text-center text-body-emphasis">Principais Funcionalidades</h2>
+            <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+                <div class="col fade-in">
+                    <div class="card h-100 text-center p-3">
+                        <i class="bi bi-window-sidebar text-primary" style="font-size: 3rem;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title text-body-emphasis">Interface Intuitiva</h5>
+                            <p class="card-text text-body-secondary">Design limpo e moderno que permite que você foque
+                                no que realmente importa: suas tarefas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col fade-in">
+                    <div class="card h-100 text-center p-3">
+                        <i class="bi bi-calendar-check text-primary" style="font-size: 3rem;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title text-body-emphasis">Agendamento Inteligente</h5>
+                            <p class="card-text text-body-secondary">Organize seus compromissos e prazos com um
+                                calendário integrado e notificações automáticas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col fade-in">
+                    <div class="card h-100 text-center p-3">
+                        <i class="bi bi-graph-up-arrow text-primary" style="font-size: 3rem;"></i>
+                        <div class="card-body">
+                            <h5 class="card-title text-body-emphasis">Relatórios de Produtividade</h5>
+                            <p class="card-text text-body-secondary">Acompanhe seu desempenho com gráficos e relatórios
+                                detalhados para otimizar seu tempo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section bg-body-tertiary py-5" id="showcase">
+        <div class="container fade-in">
+            <h2 class="pb-2 border-bottom text-center text-body-emphasis">Conheça a Plataforma</h2>
+            <div id="carouselExampleCaptions" class="carousel slide mt-5 shadow-lg" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner rounded-3">
+                    <div class="carousel-item active">
+                        <img src="img/maos.jpg"
+                            class="d-block w-100" alt="Interface principal do ProdutoX mostrando o dashboard.">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity-50 p-2 rounded">
+                            <h5 class="text-white">Dashboard Principal</h5>
+                            <p class="text-white-50">Tenha uma visão geral de todas as suas atividades e pendências em
+                                um só lugar.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/solution.jpg"
+                            class="d-block w-100" alt="Seção de calendário integrado do ProdutoX com compromissos.">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity-50 p-2 rounded">
+                            <h5 class="text-white">Calendário Integrado</h5>
+                            <p class="text-white-50">Visualize e gerencie seus prazos de forma eficiente e visual.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/grafico.jpg"
+                            class="d-block w-100" alt="Gráficos e relatórios de performance do usuário no ProdutoX.">
+                        <div class="carousel-caption d-none d-md-block bg-dark-opacity-50 p-2 rounded">
+                            <h5 class="text-white">Relatórios de Performance</h5>
+                            <p class="text-white-50">Analise seus dados de produtividade para tomar decisões mais
+                                inteligentes.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="page-section py-5" id="pricing">
+        <div class="container">
+            <header class="text-center mb-5">
+                <h2 class="pb-2 border-bottom text-body-emphasis">Planos e Preços</h2>
+                <p class="lead text-body-secondary">Escolha o plano que melhor se adapta às suas necessidades.</p>
+            </header>
+            <main>
+                <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+                    <div class="col fade-in">
+                        <div class="card mb-4 rounded-3 shadow-sm">
+                            <div class="card-header py-3">
+                                <h4 class="my-0 fw-normal text-body-emphasis">Básico</h4>
+                            </div>
+                            <div class="card-body">
+                                <h1 class="card-title pricing-card-title text-body-emphasis">R$29<small
+                                        class="text-body-secondary fw-light">/mês</small></h1>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-body-secondary">10 usuários incluídos</li>
+                                    <li class="list-group-item text-body-secondary">2 GB de armazenamento</li>
+                                    <li class="list-group-item text-body-secondary">Suporte por email</li>
+                                </ul>
+                                <button type="button" class="w-100 btn btn-lg btn-outline-primary mt-3">Assine
+                                    agora</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col fade-in">
+                        <div class="card card-highlight mb-4 rounded-3 shadow-sm">
+                            <div class="card-header py-3 text-bg-primary border-primary">
+                                <h4 class="my-0 fw-normal text-white">Pro</h4>
+                            </div>
+                            <div class="card-body">
+                                <h1 class="card-title pricing-card-title text-body-emphasis">R$59<small
+                                        class="text-body-secondary fw-light">/mês</small></h1>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-body-secondary">20 usuários incluídos</li>
+                                    <li class="list-group-item text-body-secondary">10 GB de armazenamento</li>
+                                    <li class="list-group-item text-body-secondary">Suporte prioritário por email</li>
+                                </ul>
+                                <button type="button" class="w-100 btn btn-lg btn-primary mt-3">Comece agora</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col fade-in">
+                        <div class="card mb-4 rounded-3 shadow-sm">
+                            <div class="card-header py-3">
+                                <h4 class="my-0 fw-normal text-body-emphasis">Enterprise</h4>
+                            </div>
+                            <div class="card-body">
+                                <h1 class="card-title pricing-card-title text-body-emphasis">R$99<small
+                                        class="text-body-secondary fw-light">/mês</small></h1>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item text-body-secondary">Usuários ilimitados</li>
+                                    <li class="list-group-item text-body-secondary">100 GB de armazenamento</li>
+                                    <li class="list-group-item text-body-secondary">Suporte por telefone e email</li>
+                                </ul>
+                                <button type="button" class="w-100 btn btn-lg btn-outline-primary mt-3">Entre em
+                                    contato</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <section class="page-section bg-body-tertiary py-5" id="faq">
+        <div class="container">
+            <h2 class="text-center mb-4 text-body-emphasis">Perguntas Frequentes</h2>
+            <div class="accordion mx-auto fade-in" style="max-width: 800px;" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Como funciona o período de teste?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <strong>Oferecemos 14 dias de teste gratuito em nosso plano Pro.</strong> Você pode usar
+                            todas as funcionalidades sem compromisso e sem precisar cadastrar um cartão de crédito. Ao
+                            final do período, você pode escolher assinar um plano ou sua conta será automaticamente
+                            convertida para a versão gratuita.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Posso cancelar minha assinatura a qualquer momento?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Sim! Você pode cancelar sua assinatura a qualquer momento através do painel de controle da
+                            sua conta. O cancelamento será efetivado ao final do seu ciclo de faturamento atual, e
+                            nenhum valor adicional será cobrado.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Quais formas de pagamento são aceitas?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            Aceitamos os principais cartões de crédito (Visa, MasterCard, American Express) e pagamentos
+                            via PayPal. Para planos Enterprise, também oferecemos a opção de faturamento via boleto
+                            bancário.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container text-center fade-in">
+            <h3 class="mb-3 text-body-emphasis">Fique por dentro das novidades</h3>
+            <p class="lead mb-4 text-body-secondary">Assine nossa newsletter para receber dicas de produtividade e
+                notícias sobre o ProdutoX.</p>
+            <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal"
+                data-bs-target="#newsletterModal">
+                Inscrever-se
+            </button>
+        </div>
+    </section>
+
+    <div class="modal fade" id="newsletterModal" tabindex="-1" aria-labelledby="newsletterModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5 text-body-emphasis" id="newsletterModalLabel">Assine nossa Newsletter
+                    </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-body-secondary">Deixe seu melhor e-mail para receber conteúdos exclusivos.</p>
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label text-body-secondary">Endereço de
+                                e-mail</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <button type="button" class="btn btn-primary">Inscrever</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer mt-auto">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-3">
+                <div class="col-md-4 d-flex align-items-center">
+                    <span class="mb-3 mb-md-0 text-body-secondary">&copy; 2025 ProdutoX, Inc</span>
+                </div>
+                <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                    <li class="ms-3"><a class="text-body-secondary" href="#" data-bs-toggle="tooltip"
+                            data-bs-placement="top" title="Twitter"><i class="bi bi-twitter-x fs-4"></i></a></li>
+                    <li class="ms-3"><a class="text-body-secondary" href="#" data-bs-toggle="tooltip"
+                            data-bs-placement="top" title="Instagram"><i class="bi bi-instagram fs-4"></i></a></li>
+                    <li class="ms-3"><a class="text-body-secondary" href="#" data-bs-toggle="tooltip"
+                            data-bs-placement="top" title="Facebook"><i class="bi bi-facebook fs-4"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
